@@ -13,7 +13,7 @@ CodeIgniter3 ユーザーガイド 日本語ドキュメントについては数
 * rochefortさんのプロジェクト
  * [Github](https://github.com/rochefort/user_guide_src_ja)
 
-# ユーザー会のレポジトリをforkしていないプロジェクト
+# forkしていないプロジェクト
 * NEKOGETプロジェクト
  * [HTML](http://pneskin2.nekoget.com/codeigniter/3/user_guide/)
  * [Github](https://github.com/NEKOGET/ci_user_guide_src)
